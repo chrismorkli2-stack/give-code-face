@@ -35,11 +35,11 @@ https://pixel-perfect-replay-65413.lovable.app
 
 | # | Distance (km) | Peak | Student | Python output | App output |
 |---|---------------|------|---------|---------------|------------|
-| 1 | 3 | no | no | The fare is: GHS5.00 | |
-| 2 | 5 | yes | no | The fare is: GHS6.00 | |
-| 3 | 15 | no | yes | The fare is: GHS8.10 | |
-| 4 | 23 | yes | yes | The fare is: GHS12.96 | |
-| 5 | 0 | no | no | Error: Distance must be more than 0 | |
+| 1 | 3 | no | no | The fare is: GHS5.00 | The fare is: GHS5.00 |
+| 2 | 5 | yes | no | The fare is: GHS6.00 | The fare is: GHS6.00 |
+| 3 | 15 | no | yes | The fare is: GHS8.10 | The fare is: GHS8.10 |
+| 4 | 23 | yes | yes | The fare is: GHS12.96 | The fare is: GHS12.96 |
+| 5 | 0 | no | no | Error: Distance must be more than 0 |  Error: Distance must be more than 0 |
 
 ## Reflection
 
