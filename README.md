@@ -43,10 +43,10 @@ https://pixel-perfect-replay-65413.lovable.app
 
 ## Reflection
 
-1. The distance tiers, peak x1.20, student x0.90 and both error messages remain. input() and print() became form fields and a result card; typed yes/no became toggles.
+1. What stayed the same: The distance-based fare tiers, peak-hour multiplier (x1.20), student discount (x0.90) and both error messages all carried over unchanged. Python's input() and print() became form fields and a result card, and typed yes/no answers became toggles.
+   
+2. Differences found: None. I ran five test cases and compared each app result against my Python output in the table above; all matched.
 
-2. No differences appeared in my five tests. I checked by comparing each app result against my Python output in the table above.
+3. What the AI added: A fare breakdown, reset button, dark mode and trotro icon. The breakdown helped users understand their fare; dark mode and the icon were unnecessary but harmless.
 
-3. It added a fare breakdown, reset button, dark mode and a trotro icon. The breakdown was useful; dark mode and the icon were unnecessary but harmless.
-
-4. Commuters, students and trotro mates could use it. Before sharing, I would confirm real fares with operators, add error handling for blank input, and publish it online.
+4. Next steps: Commuters, students and trotro mates could use it. Before sharing, I would verify fares with real operators, add error handling for blank input, and publish it online.
